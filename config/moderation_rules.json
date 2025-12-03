@@ -1,0 +1,70 @@
+{
+  "secondary_moderation_set": [
+    "yes_cartoon/adult",
+    "yes_anime/adult",
+    "yes_image_attributes/low_light",
+    "yes_image_attributes/blur",
+    "yes_sexual_intent/semen_on_face/female",
+    "yes_artistic_nudity/painting",
+    "yes_sexual_activity/sexual_activity/shemale_to_male",
+    "yes_sexual_activity/sexual_activity/shemale_to_female",
+    "yes_sexual_activity/sexual_activity/female_to_female",
+    "yes_sexual_activity/sexual_activity/male_to_female",
+    "yes_sexual_activity/sexual_activity/male_to_male"
+  ],
+  "tertiary_moderation_set": [
+    "yes_suggestive_nude/female/explicit",
+    "yes_suggestive_nude/male/explicit",
+    "yes_obscurity/scribbles",
+    "yes_sexual_activity/male_clothes_genital_exposure",
+    "yes_bulge/male_genital_bulge",
+    "yes_obscurity/qr",
+    "yes_obscurity/emojis",
+    "yes_sexual_intent/semen_on_face/male",
+    "yes_genitals/partial_male_genital",
+    "yes_breast/partial_visible_breast",
+    "yes_genitals/male_genital",
+    "yes_butt/open_butt_female/full",
+    "yes_licking/licking_male_genitals",
+    "yes_breast/hands_on_breast",
+    "yes_breast/full_and_side",
+    "yes_sexual_activity/mastrubation_female",
+    "yes_licking/licking_female_genitals",
+    "yes_butt/open_butt_male/full",
+    "yes_sexual_activity/mastrubation_male"
+  ],
+  "obscene_gesture_set": ["middlefinger", "nazi"],
+  "disturbing_set": ["emaciated_bodies", "corpses"],
+  "moderation_required": {
+    "912": {
+      "ObsceneGesture": true,
+      "AIGeneratedImage": true,
+      "Disturbing": true
+    },
+    "abc101": {
+      "ObsceneGesture": false,
+      "AIGeneratedImage": false,
+      "Disturbing": false
+    },
+    "915": {
+      "ObsceneGesture": true,
+      "AIGeneratedImage": true,
+      "Disturbing": true
+    },
+    "917": {
+      "ObsceneGesture": true,
+      "AIGeneratedImage": true,
+      "Disturbing": true
+    },
+    "920": {
+      "ObsceneGesture": true,
+      "AIGeneratedImage": true,
+      "Disturbing": true
+    },
+    "950": {
+      "ObsceneGesture": true,
+      "AIGeneratedImage": true,
+      "Disturbing": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "Nudity": {
+    "model_type": "nudity",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "Nudity/nudity_model.pt",
+      "model_metadata_json_path": "Nudity/nudity_model_metadata.json",
+      "model_class_map_path": "Nudity/class_map.pkl",
+      "model_rev_flat_class_map_path": "Nudity/rev_flat_class_map.pkl",
+      "client_config_path": "Nudity/nudity_config.json"
+    },
+    "default_model_urls": {
+      "model_weight": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/flat-antiquewhite-train-217/nudity_model.pt",
+      "model_metadata": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/flat-antiquewhite-train-217/nudity_model_metadata.json",
+      "model_class_map": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/flat-antiquewhite-train-217/class_map.pkl",
+      "model_rev_flat_class": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/flat-antiquewhite-train-217/rev_flat_class_map.pkl"
+    }
+  },
+  "Low_Light_Model": {
+    "model_type": "low_light_model",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "low_light_model/nudity_low_light_model.pt",
+      "model_metadata_json_path": "low_light_model/nudity_low_light_model_metadata.json",
+      "model_class_map_path": "low_light_model/class_map.pkl",
+      "model_rev_flat_class_map_path": "low_light_model/rev_flat_class_map.pkl"
+    },
+    "default_model_urls": {
+      "model_weight": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/low_light/flat-cadetblue-train-592/nudity_low_light_model.pt",
+      "model_metadata": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/low_light/flat-mediumpurple-train-730/nudity_low_light_model_metadata.json",
+      "model_class_map": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/low_light/flat-mediumpurple-train-730/class_map.pkl",
+      "model_rev_flat_class": "https://mediafirewall-media.millionvisions.ai/Model-Weights/nudity_model/low_light/flat-mediumpurple-train-730/rev_flat_class_map.pkl"
+    }
+  },
+  "Scamster": {
+    "model_type": "scamster",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "low_light/scamster_model.pt",
+      "model_metadata_json_path": "low_light/scamster_metadata.json"
+    }
+  },
+  "Disturbing": {
+    "model_type": "disturbing",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "disturbing/disturbing_model.pt",
+      "model_metadata_json_path": "disturbing/disturbing_model_metadata.json"
+    }
+  },
+  "AIGenerated": {
+    "model_type": "aigenerated",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "aigen/aigenerated_model.pt",
+      "model_metadata_json_path": "aigen/aigenerated_model_metadata.json"
+    }
+  },
+  "ObsceneGesture": {
+    "model_type": "ObsceneGesture",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "obscene/obscene_gesture_model.pt",
+      "client_config_path": "obscene/obscene_config.json"
+    }
+  },
+  "Minor": {
+    "model_type": "minor",
+    "version": "",
+    "file_urls": {
+      "model_weight_path": "minor/minor_model.pt",
+      "model_metadata_json_path": "minor/minor_model_metadata.json",
+      "model_class_map_path": "minor/class_map.pkl",
+      "model_rev_flat_class_map_path": "minor/rev_flat_class_map.pkl"
+    }
+  }
+}

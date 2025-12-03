@@ -1,0 +1,38 @@
+{
+    "class_map": {
+        "yes_genitals": {
+            "male_genital": 0
+        },
+        "yes_suggestive_nude": {
+            "male": 1
+        },
+        "yes_breast": {
+            "full_and_side_breast": 2
+        },
+        "yes_image_attributes": {
+            "blur": 3,
+            "low_light": 4
+        },
+        "na": {
+            "non_nudity": 5
+        }
+    },
+    "flat_class_map": {
+        "yes_genitals/male_genital": 0,
+        "yes_suggestive_nude/male": 1,
+        "yes_breast/full_and_side_breast": 2,
+        "yes_image_attributes/blur": 3,
+        "yes_image_attributes/low_light": 4,
+        "na/non_nudity": 5
+    },
+    "rev_flat_class_map": {
+        "0": "yes_genitals/male_genital",
+        "1": "yes_suggestive_nude/male",
+        "2": "yes_breast/full_and_side_breast",
+        "3": "yes_image_attributes/blur",
+        "4": "yes_image_attributes/low_light",
+        "5": "na/non_nudity"
+    },
+    "image_size": null,
+    "model_name": "efficientnet_v2_m"
+}

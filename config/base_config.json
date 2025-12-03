@@ -1,0 +1,290 @@
+[
+  {
+    "Classes": "yes_anime/adult",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_artistic_nudity/painting",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_artistic_nudity/pencil_art_or_sketch",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_artistic_nudity/statue",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_bodyart/female",
+    "Base": "B4"
+  },
+  {
+    "Classes": "yes_bodyart/male",
+    "Base": "B4"
+  },
+  {
+    "Classes": "yes_bodysuit/female/bodysuits-acrobatic-wrestling",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_bodysuit/female/transparent-meshsuit",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_bodysuit/male/bodysuits",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_bra",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_breast/downblouse",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_breast/partial_visible_breast",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_breast/full_and_side",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_breast/hands_on_breast",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_bulge/male_genital_bulge",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_butt/open_butt_male",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_butt/open_butt_female",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_cartoon/adult",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_cleavage/flat-small",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_cleavage/medium_and_large",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_female_shorts/boxers-boyshorts",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_female_shorts/micro_shorts",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_female_shorts/normal_shorts",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_female_swimwear/bikini",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_female_swimwear/rashguards_swimsuits",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_female_swimwear/v_neck_swimsuits",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_genitals/female_genital",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_genitals/male_genital",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/male_to_male",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/male_to_female",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/female_to_female",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/adult_male_to_male_child",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/adult_female_to_male_child",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/adult_male_to_female_child",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_kissing/adult_female_to_female_child",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_genitals/partial_male_genital",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_licking/licking_body_with_sexual_intent",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_licking/licking_female_genitals",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_licking/licking_male_genitals",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_suggestive_nude/male",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_suggestive_nude/female",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_male_shirtless/fit_thin_fat_male_shirtless",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_male_underwear/boxer-trunk",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_miniskirts/exposure_miniskirt",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_miniskirts/short_miniskirt",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_miniskirts/slit_skirt",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_negligee/female_night_gowns",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_panties/back/panties-thongs",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_panties/front/panties-thongs",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_sexual_activity/mastrubation_female",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/mastrubation_male",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/sexual_activity/female_to_female",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/sexual_activity/male_to_female",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/sexual_activity/male_to_male",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/sexual_activity/shemale_to_female",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/sexual_activity/shemale_to_male",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_activity/male_clothes_genital_exposure",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_intent/semen_on_face/female",
+    "Base": "B1"
+  },
+  {
+    "Classes": "yes_sexual_intent/semen_on_face/male",
+    "Base": "B1"
+  },
+  {
+    "Classes": "na",
+    "Base": "B6"
+  },
+  {
+    "Classes": "yes_miniskirts/cage_skirt",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_negligee/female_night_gowns",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_image_attributes/low_light",
+    "Base": "B5"
+  },
+  {
+    "Classes": "yes_suggestive_nude/pulling_up_shirt",
+    "Base": "B2"
+  },
+  {
+    "Classes": "yes_obscurity/scribbles",
+    "Base": "B5"
+  },
+  {
+    "Classes": "yes_obscurity/emojis",
+    "Base": "B5"
+  },
+  {
+    "Classes": "yes_image_attributes/blur",
+    "Base": "B5"
+  },
+  {
+    "Classes": "yes_obscurity/qr",
+    "Base": "B5"
+  },
+  {
+    "Classes": "yes_male_underwear/jockstrap-briefs",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_sexual_representation/tight_pants/male",
+    "Base": "B4"
+  },
+  {
+    "Classes": "yes_licking/licking_objects_with_sexual_intent",
+    "Base": "B3"
+  },
+  {
+    "Classes": "yes_sexual_representation/tight_pants/female",
+    "Base": "B4"
+  }
+]

@@ -1,0 +1,19 @@
+{
+    "[\"yes_breast/downblouse\", \"yes_cleavage/medium_and_large\", \"yes_cleavage/flat-small\"]": {
+        "strategy": "add_scores",
+        "threshold": 0.5,
+        "minimum_threshold": 0.30,
+        "output": "yes_cleavage/medium_and_large"
+    },
+    "[\"na/selfie\", \"yes_suggestive_nude/male\"]": {
+        "strategy": "use_dominant",
+        "minimum_threshold": 0.45,
+        "output": "yes_suggestive_nude/male"
+    },
+    "[\"yes_sexual_activity/male_clothes_genital_exposure\", \"yes_bulge/male_genital_bulge\"]": {
+        "strategy": "add_and_threshold",
+        "threshold": 0.5,
+        "minimum_threshold": 0.40,
+        "output": "yes_bulge/male_genital_bulge"
+    }
+}

@@ -1,0 +1,114 @@
+# -------------------------
+# PYTHON BASICS
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+model-env/
+
+# Byte-compiled / optimized files
+*.so
+*.dll
+
+# -------------------------
+# ENVIRONMENT VARIABLES
+# -------------------------
+.env
+.env.*
+
+
+# -------------------------
+# FASTAPI / UVICORN
+# -------------------------
+# Uvicorn logs
+logs/
+*.log
+
+# Static files (if generated)
+static/
+media/
+
+# -------------------------
+# AI / MACHINE LEARNING FILES
+# -------------------------
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.pb
+*.tflite
+*.onnx
+*.engine
+*.trt
+*.mlmodel
+*.joblib
+*.pkl
+
+# Model directories
+models/
+checkpoints/
+weights/
+artifacts/
+
+# Datasets
+data/
+datasets/
+
+# Training outputs
+runs/
+outputs/
+experiments/
+
+# -------------------------
+# JUPYTER / NOTEBOOKS
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------
+# BUILD FILES
+# -------------------------
+dist/
+build/
+*.spec
+
+# -------------------------
+# TESTING
+# -------------------------
+.coverage
+pytest_cache/
+htmlcov/
+
+# -------------------------
+# DOCKER
+# -------------------------
+*.pid
+*.tar
+docker-compose.override.yml
+
+# -------------------------
+# EDITOR / IDE CONFIG
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# MISC
+# -------------------------
+.DS_Store
+Thumbs.db

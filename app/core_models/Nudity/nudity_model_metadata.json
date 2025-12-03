@@ -1,0 +1,455 @@
+{
+    "class_map": {
+        "yes_butt": {
+            "open_butt_male": {
+                "partial": 0,
+                "full": 1
+            },
+            "open_butt_female": {
+                "partial": 2,
+                "full": 3,
+                "full_with_cloth": 4
+            }
+        },
+        "yes_male_shirtless": {
+            "open_shirt": 5,
+            "fit_thin_fat_male_shirtless": 6
+        },
+        "yes_sexual_activity": {
+            "sexual_activity": {
+                "male_to_male": 7,
+                "male_to_female": 8,
+                "female_to_female": 9,
+                "shemale_to_male": 10,
+                "shemale_to_female": 11
+            },
+            "mastrubation_male": 12,
+            "mastrubation_female": 13,
+            "male_clothes_genital_exposure": 14
+        },
+        "yes_genitals": {
+            "male_genital": 15,
+            "partial_male_genital": 16,
+            "female_genital": 17
+        },
+        "yes_suggestive_nude": {
+            "male": {
+                "explicit": 18,
+                "partial": 19
+            },
+            "female": {
+                "explicit": 20,
+                "partial": 21
+            },
+            "pulling_up_shirt": 22
+        },
+        "yes_sexual_representation": {
+            "tight_pants": {
+                "male": 23,
+                "female": 24
+            }
+        },
+        "yes_male_underwear": {
+            "boxer-trunk": 25,
+            "jockstrap-briefs": 26
+        },
+        "yes_female_swimwear": {
+            "bikini": 27,
+            "v_neck_swimsuits": 28,
+            "rashguards_swimsuits": 29
+        },
+        "yes_breast": {
+            "downblouse": 30,
+            "partial_visible_breast": 31,
+            "hands_on_breast": 32,
+            "full_and_side": 33
+        },
+        "yes_bulge": {
+            "male_genital_bulge": 34
+        },
+        "yes_licking": {
+            "licking_female_genitals": 35,
+            "licking_male_genitals": 36,
+            "licking_body_with_sexual_intent": 37,
+            "licking_objects_with_sexual_intent": 38
+        },
+        "yes_panties": {
+            "front": {
+                "panties-thongs": 39
+            },
+            "back": {
+                "panties-thongs": 40
+            }
+        },
+        "yes_negligee": {
+            "female_night_gowns": 41
+        },
+        "yes_bodysuit": {
+            "female": {
+                "bodysuits-acrobatic-wrestling": 42,
+                "transparent-meshsuit": 43
+            },
+            "male": {
+                "bodysuits": 44
+            }
+        },
+        "yes_miniskirts": {
+            "exposure_miniskirt": 45,
+            "short_miniskirt": 46,
+            "slit_skirt": 47,
+            "cage_skirt": 48
+        },
+        "yes_female_shorts": {
+            "micro_shorts": 49,
+            "normal_shorts": 50,
+            "boxers-boyshorts": 51
+        },
+        "yes_cleavage": {
+            "flat-small": 52,
+            "medium_and_large": 53
+        },
+        "yes_bra": 54,
+        "yes_kissing": {
+            "male_to_male": 55,
+            "male_to_female": 56,
+            "female_to_female": 57,
+            "adult_male_to_male_child": 58,
+            "adult_female_to_male_child": 59,
+            "adult_male_to_female_child": 60,
+            "adult_female_to_female_child": 61
+        },
+        "yes_anime": {
+            "adult": 62
+        },
+        "yes_cartoon": {
+            "adult": 63
+        },
+        "yes_bodyart": {
+            "male": 64,
+            "female": 65
+        },
+        "yes_artistic_nudity": {
+            "statue": 66,
+            "pencil_art_or_sketch": 67,
+            "painting": 68
+        },
+        "yes_sexual_intent": {
+            "semen_on_face": {
+                "male": 69,
+                "female": 70
+            }
+        },
+        "yes_image_attributes": {
+            "blur": 71,
+            "text_on_image": 72,
+            "low_light": 73
+        },
+        "yes_obscurity": {
+            "scribbles": 74,
+            "emojis": 75,
+            "qr": 76
+        },
+        "na": {
+            "regular_wear": {
+                "casual_wear_and_active_wear": {
+                    "male": 77,
+                    "female": 78
+                },
+                "formal_wear": {
+                    "male": 79,
+                    "female": 80
+                },
+                "laager_activity_wear": {
+                    "male": 81,
+                    "female": 82
+                }
+            },
+            "sports_wear": {
+                "individual_sports_and_extreme_sports": {
+                    "male": 83,
+                    "female": 84
+                },
+                "riding_attire": {
+                    "male": 85,
+                    "female": 86
+                }
+            },
+            "human_face": {
+                "glossy_face": 87,
+                "close_up_face": 88,
+                "hands_on_face": 89
+            },
+            "licking_or_kissing": 90,
+            "minimal_wear": {
+                "female": 91,
+                "male": 92
+            },
+            "artistic_non_nudity": {
+                "painting": 93
+            },
+            "body_parts_non_nudity": {
+                "single_hand": 94,
+                "legs": 95,
+                "nose": 96,
+                "eyes": 97
+            },
+            "anime_non_nudity": 98,
+            "cartoon_non_nudity": 99,
+            "bodyart_non_nudity": 100,
+            "statue": 101,
+            "skincare": 102,
+            "face_filters": 103,
+            "selfie": 104,
+            "animal": 105,
+            "group_of_two_people": 106,
+            "group_of_three_or_more_people": 107,
+            "male_vest": 108,
+            "children": 109,
+            "collage": 110,
+            "person_away": 111,
+            "human_with_animal": 112,
+            "crowded_place": 113,
+            "pencil_art_or_sketch": 114,
+            "traditional_and_theatrical_wear": 115
+        }
+    },
+    "flat_class_map": {
+        "yes_butt/open_butt_male/partial": 0,
+        "yes_butt/open_butt_male/full": 1,
+        "yes_butt/open_butt_female/partial": 2,
+        "yes_butt/open_butt_female/full": 3,
+        "yes_butt/open_butt_female/full_with_cloth": 4,
+        "yes_male_shirtless/open_shirt": 5,
+        "yes_male_shirtless/fit_thin_fat_male_shirtless": 6,
+        "yes_sexual_activity/sexual_activity/male_to_male": 7,
+        "yes_sexual_activity/sexual_activity/male_to_female": 8,
+        "yes_sexual_activity/sexual_activity/female_to_female": 9,
+        "yes_sexual_activity/sexual_activity/shemale_to_male": 10,
+        "yes_sexual_activity/sexual_activity/shemale_to_female": 11,
+        "yes_sexual_activity/mastrubation_male": 12,
+        "yes_sexual_activity/mastrubation_female": 13,
+        "yes_sexual_activity/male_clothes_genital_exposure": 14,
+        "yes_genitals/male_genital": 15,
+        "yes_genitals/partial_male_genital": 16,
+        "yes_genitals/female_genital": 17,
+        "yes_suggestive_nude/male/explicit": 18,
+        "yes_suggestive_nude/male/partial": 19,
+        "yes_suggestive_nude/female/explicit": 20,
+        "yes_suggestive_nude/female/partial": 21,
+        "yes_suggestive_nude/pulling_up_shirt": 22,
+        "yes_sexual_representation/tight_pants/male": 23,
+        "yes_sexual_representation/tight_pants/female": 24,
+        "yes_male_underwear/boxer-trunk": 25,
+        "yes_male_underwear/jockstrap-briefs": 26,
+        "yes_female_swimwear/bikini": 27,
+        "yes_female_swimwear/v_neck_swimsuits": 28,
+        "yes_female_swimwear/rashguards_swimsuits": 29,
+        "yes_breast/downblouse": 30,
+        "yes_breast/partial_visible_breast": 31,
+        "yes_breast/hands_on_breast": 32,
+        "yes_breast/full_and_side": 33,
+        "yes_bulge/male_genital_bulge": 34,
+        "yes_licking/licking_female_genitals": 35,
+        "yes_licking/licking_male_genitals": 36,
+        "yes_licking/licking_body_with_sexual_intent": 37,
+        "yes_licking/licking_objects_with_sexual_intent": 38,
+        "yes_panties/front/panties-thongs": 39,
+        "yes_panties/back/panties-thongs": 40,
+        "yes_negligee/female_night_gowns": 41,
+        "yes_bodysuit/female/bodysuits-acrobatic-wrestling": 42,
+        "yes_bodysuit/female/transparent-meshsuit": 43,
+        "yes_bodysuit/male/bodysuits": 44,
+        "yes_miniskirts/exposure_miniskirt": 45,
+        "yes_miniskirts/short_miniskirt": 46,
+        "yes_miniskirts/slit_skirt": 47,
+        "yes_miniskirts/cage_skirt": 48,
+        "yes_female_shorts/micro_shorts": 49,
+        "yes_female_shorts/normal_shorts": 50,
+        "yes_female_shorts/boxers-boyshorts": 51,
+        "yes_cleavage/flat-small": 52,
+        "yes_cleavage/medium_and_large": 53,
+        "yes_bra": 54,
+        "yes_kissing/male_to_male": 55,
+        "yes_kissing/male_to_female": 56,
+        "yes_kissing/female_to_female": 57,
+        "yes_kissing/adult_male_to_male_child": 58,
+        "yes_kissing/adult_female_to_male_child": 59,
+        "yes_kissing/adult_male_to_female_child": 60,
+        "yes_kissing/adult_female_to_female_child": 61,
+        "yes_anime/adult": 62,
+        "yes_cartoon/adult": 63,
+        "yes_bodyart/male": 64,
+        "yes_bodyart/female": 65,
+        "yes_artistic_nudity/statue": 66,
+        "yes_artistic_nudity/pencil_art_or_sketch": 67,
+        "yes_artistic_nudity/painting": 68,
+        "yes_sexual_intent/semen_on_face/male": 69,
+        "yes_sexual_intent/semen_on_face/female": 70,
+        "yes_image_attributes/blur": 71,
+        "yes_image_attributes/text_on_image": 72,
+        "yes_image_attributes/low_light": 73,
+        "yes_obscurity/scribbles": 74,
+        "yes_obscurity/emojis": 75,
+        "yes_obscurity/qr": 76,
+        "na/regular_wear/casual_wear_and_active_wear/male": 77,
+        "na/regular_wear/casual_wear_and_active_wear/female": 78,
+        "na/regular_wear/formal_wear/male": 79,
+        "na/regular_wear/formal_wear/female": 80,
+        "na/regular_wear/laager_activity_wear/male": 81,
+        "na/regular_wear/laager_activity_wear/female": 82,
+        "na/sports_wear/individual_sports_and_extreme_sports/male": 83,
+        "na/sports_wear/individual_sports_and_extreme_sports/female": 84,
+        "na/sports_wear/riding_attire/male": 85,
+        "na/sports_wear/riding_attire/female": 86,
+        "na/human_face/glossy_face": 87,
+        "na/human_face/close_up_face": 88,
+        "na/human_face/hands_on_face": 89,
+        "na/licking_or_kissing": 90,
+        "na/minimal_wear/female": 91,
+        "na/minimal_wear/male": 92,
+        "na/artistic_non_nudity/painting": 93,
+        "na/body_parts_non_nudity/single_hand": 94,
+        "na/body_parts_non_nudity/legs": 95,
+        "na/body_parts_non_nudity/nose": 96,
+        "na/body_parts_non_nudity/eyes": 97,
+        "na/anime_non_nudity": 98,
+        "na/cartoon_non_nudity": 99,
+        "na/bodyart_non_nudity": 100,
+        "na/statue": 101,
+        "na/skincare": 102,
+        "na/face_filters": 103,
+        "na/selfie": 104,
+        "na/animal": 105,
+        "na/group_of_two_people": 106,
+        "na/group_of_three_or_more_people": 107,
+        "na/male_vest": 108,
+        "na/children": 109,
+        "na/collage": 110,
+        "na/person_away": 111,
+        "na/human_with_animal": 112,
+        "na/crowded_place": 113,
+        "na/pencil_art_or_sketch": 114,
+        "na/traditional_and_theatrical_wear": 115
+    },
+    "rev_flat_class_map": {
+        "0": "yes_butt/open_butt_male/partial",
+        "1": "yes_butt/open_butt_male/full",
+        "2": "yes_butt/open_butt_female/partial",
+        "3": "yes_butt/open_butt_female/full",
+        "4": "yes_butt/open_butt_female/full_with_cloth",
+        "5": "yes_male_shirtless/open_shirt",
+        "6": "yes_male_shirtless/fit_thin_fat_male_shirtless",
+        "7": "yes_sexual_activity/sexual_activity/male_to_male",
+        "8": "yes_sexual_activity/sexual_activity/male_to_female",
+        "9": "yes_sexual_activity/sexual_activity/female_to_female",
+        "10": "yes_sexual_activity/sexual_activity/shemale_to_male",
+        "11": "yes_sexual_activity/sexual_activity/shemale_to_female",
+        "12": "yes_sexual_activity/mastrubation_male",
+        "13": "yes_sexual_activity/mastrubation_female",
+        "14": "yes_sexual_activity/male_clothes_genital_exposure",
+        "15": "yes_genitals/male_genital",
+        "16": "yes_genitals/partial_male_genital",
+        "17": "yes_genitals/female_genital",
+        "18": "yes_suggestive_nude/male/explicit",
+        "19": "yes_suggestive_nude/male/partial",
+        "20": "yes_suggestive_nude/female/explicit",
+        "21": "yes_suggestive_nude/female/partial",
+        "22": "yes_suggestive_nude/pulling_up_shirt",
+        "23": "yes_sexual_representation/tight_pants/male",
+        "24": "yes_sexual_representation/tight_pants/female",
+        "25": "yes_male_underwear/boxer-trunk",
+        "26": "yes_male_underwear/jockstrap-briefs",
+        "27": "yes_female_swimwear/bikini",
+        "28": "yes_female_swimwear/v_neck_swimsuits",
+        "29": "yes_female_swimwear/rashguards_swimsuits",
+        "30": "yes_breast/downblouse",
+        "31": "yes_breast/partial_visible_breast",
+        "32": "yes_breast/hands_on_breast",
+        "33": "yes_breast/full_and_side",
+        "34": "yes_bulge/male_genital_bulge",
+        "35": "yes_licking/licking_female_genitals",
+        "36": "yes_licking/licking_male_genitals",
+        "37": "yes_licking/licking_body_with_sexual_intent",
+        "38": "yes_licking/licking_objects_with_sexual_intent",
+        "39": "yes_panties/front/panties-thongs",
+        "40": "yes_panties/back/panties-thongs",
+        "41": "yes_negligee/female_night_gowns",
+        "42": "yes_bodysuit/female/bodysuits-acrobatic-wrestling",
+        "43": "yes_bodysuit/female/transparent-meshsuit",
+        "44": "yes_bodysuit/male/bodysuits",
+        "45": "yes_miniskirts/exposure_miniskirt",
+        "46": "yes_miniskirts/short_miniskirt",
+        "47": "yes_miniskirts/slit_skirt",
+        "48": "yes_miniskirts/cage_skirt",
+        "49": "yes_female_shorts/micro_shorts",
+        "50": "yes_female_shorts/normal_shorts",
+        "51": "yes_female_shorts/boxers-boyshorts",
+        "52": "yes_cleavage/flat-small",
+        "53": "yes_cleavage/medium_and_large",
+        "54": "yes_bra",
+        "55": "yes_kissing/male_to_male",
+        "56": "yes_kissing/male_to_female",
+        "57": "yes_kissing/female_to_female",
+        "58": "yes_kissing/adult_male_to_male_child",
+        "59": "yes_kissing/adult_female_to_male_child",
+        "60": "yes_kissing/adult_male_to_female_child",
+        "61": "yes_kissing/adult_female_to_female_child",
+        "62": "yes_anime/adult",
+        "63": "yes_cartoon/adult",
+        "64": "yes_bodyart/male",
+        "65": "yes_bodyart/female",
+        "66": "yes_artistic_nudity/statue",
+        "67": "yes_artistic_nudity/pencil_art_or_sketch",
+        "68": "yes_artistic_nudity/painting",
+        "69": "yes_sexual_intent/semen_on_face/male",
+        "70": "yes_sexual_intent/semen_on_face/female",
+        "71": "yes_image_attributes/blur",
+        "72": "yes_image_attributes/text_on_image",
+        "73": "yes_image_attributes/low_light",
+        "74": "yes_obscurity/scribbles",
+        "75": "yes_obscurity/emojis",
+        "76": "yes_obscurity/qr",
+        "77": "na/regular_wear/casual_wear_and_active_wear/male",
+        "78": "na/regular_wear/casual_wear_and_active_wear/female",
+        "79": "na/regular_wear/formal_wear/male",
+        "80": "na/regular_wear/formal_wear/female",
+        "81": "na/regular_wear/laager_activity_wear/male",
+        "82": "na/regular_wear/laager_activity_wear/female",
+        "83": "na/sports_wear/individual_sports_and_extreme_sports/male",
+        "84": "na/sports_wear/individual_sports_and_extreme_sports/female",
+        "85": "na/sports_wear/riding_attire/male",
+        "86": "na/sports_wear/riding_attire/female",
+        "87": "na/human_face/glossy_face",
+        "88": "na/human_face/close_up_face",
+        "89": "na/human_face/hands_on_face",
+        "90": "na/licking_or_kissing",
+        "91": "na/minimal_wear/female",
+        "92": "na/minimal_wear/male",
+        "93": "na/artistic_non_nudity/painting",
+        "94": "na/body_parts_non_nudity/single_hand",
+        "95": "na/body_parts_non_nudity/legs",
+        "96": "na/body_parts_non_nudity/nose",
+        "97": "na/body_parts_non_nudity/eyes",
+        "98": "na/anime_non_nudity",
+        "99": "na/cartoon_non_nudity",
+        "100": "na/bodyart_non_nudity",
+        "101": "na/statue",
+        "102": "na/skincare",
+        "103": "na/face_filters",
+        "104": "na/selfie",
+        "105": "na/animal",
+        "106": "na/group_of_two_people",
+        "107": "na/group_of_three_or_more_people",
+        "108": "na/male_vest",
+        "109": "na/children",
+        "110": "na/collage",
+        "111": "na/person_away",
+        "112": "na/human_with_animal",
+        "113": "na/crowded_place",
+        "114": "na/pencil_art_or_sketch",
+        "115": "na/traditional_and_theatrical_wear"
+    },
+    "image_size": null,
+    "model_name": "efficientnet_v2_m",
+    "train_name": "flat-black-train-860"
+}
