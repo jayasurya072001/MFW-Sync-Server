@@ -58,7 +58,7 @@ media/
 *.pkl
 
 # Model directories
-models/
+
 checkpoints/
 weights/
 artifacts/
